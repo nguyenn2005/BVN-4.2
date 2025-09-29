@@ -13,8 +13,9 @@ def caesar_encrypt(plaintext: str, k: int) -> str:
 
 if __name__ == "__main__":
     P = "TrinhThaoNguyen"
-    k = 34  # khóa dịch
+    k = 34  
     C = caesar_encrypt(P, k)
     print("Plaintext:", P)
     print("Shift k:", k, "(effective shift:", k % 26, ")")
     print("Ciphertext:", C)
+
